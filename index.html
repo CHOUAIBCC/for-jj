@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="A love letter from Chouaib to Jana — an interactive luxury web experience.">
+    <title>From Chouaib — To Jana ♥</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Outfit:wght@200;300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- CUSTOM CURSOR                                          -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <div id="cursor" class="cursor" aria-hidden="true">
+        <div class="cursor__dot"></div>
+    </div>
+    <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- PRELOADER                                              -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <div id="preloader" class="preloader" aria-label="Loading">
+        <div class="preloader__content">
+            <svg class="preloader__svg" viewBox="0 0 600 80" xmlns="http://www.w3.org/2000/svg">
+                <text x="50%" y="55" text-anchor="middle" class="preloader__text-line preloader__line-1">
+                    From Chouaib...
+                </text>
+            </svg>
+            <svg class="preloader__svg preloader__svg--second" viewBox="0 0 500 80" xmlns="http://www.w3.org/2000/svg">
+                <text x="50%" y="55" text-anchor="middle" class="preloader__text-line preloader__line-2">
+                    To Jana.
+                </text>
+            </svg>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- 11:11 MAGICAL MESSAGE (hidden by default, JS controls) -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <div id="magical-banner" class="magical-banner" style="display: none;">
+        <div class="magical-banner__stars" aria-hidden="true"></div>
+        <p class="magical-banner__text">
+            ✦ 11:11 — I always wish for you, Jana. — Chouaib ✦
+        </p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- MAIN CONTENT WRAPPER (for Lenis smooth scroll)         -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <main id="main-content" class="main-content">
+
+        <!-- ─── HERO SECTION ──────────────────────────────── -->
+        <section id="hero" class="hero">
+            <div class="hero__glow-orb" aria-hidden="true"></div>
+            <div class="hero__content">
+                <h1 class="hero__title" id="hero-title">
+                    Hello, <span class="highlight jana-name">Jana</span>.
+                </h1>
+                <p class="hero__subtitle" id="hero-subtitle">
+                    A universe of code, just to tell you how much I love you.
+                </p>
+                <span class="hero__author" id="hero-author">— Chouaib</span>
+            </div>
+            <div class="scroll-indicator" id="scroll-indicator" aria-label="Scroll down">
+                <span class="scroll-indicator__text">Scroll</span>
+                <div class="scroll-indicator__line">
+                    <div class="scroll-indicator__dot"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ─── THINGS WE LOVE — BENTO GRID ──────────────── -->
+        <section id="bento" class="bento">
+            <div class="section-header">
+                <span class="section-header__tag">Things We Love</span>
+                <h2 class="section-header__title">A Little About <span class="highlight jana-name">Jana</span></h2>
+            </div>
+
+            <div class="bento__grid">
+
+                <!-- Card 1: The Cat Lover -->
+                <div class="bento__card bento__card--cat glass-card" id="card-cat">
+                    <div class="bento__card-inner">
+                        <svg class="cat-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg"
+                            aria-label="Sleeping cat illustration">
+                            <!-- Sleeping cat body -->
+                            <path class="cat-body" d="M40,90 Q40,50 80,45 Q100,42 120,45 Q160,50 160,90" fill="none"
+                                stroke="var(--color-gold)" stroke-width="2" stroke-linecap="round" />
+                            <!-- Cat head -->
+                            <circle class="cat-head" cx="145" cy="60" r="20" fill="none" stroke="var(--color-gold)"
+                                stroke-width="2" />
+                            <!-- Left ear -->
+                            <path class="cat-ear cat-ear--left" d="M130,45 L128,25 L140,40" fill="none"
+                                stroke="var(--color-gold)" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <!-- Right ear -->
+                            <path class="cat-ear cat-ear--right" d="M155,40 L165,25 L162,45" fill="none"
+                                stroke="var(--color-gold)" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <!-- Closed eyes (sleeping) -->
+                            <path class="cat-eye cat-eye--left" d="M138,58 Q140,55 143,58" fill="none"
+                                stroke="var(--color-gold)" stroke-width="1.5" stroke-linecap="round" />
+                            <path class="cat-eye cat-eye--right" d="M148,57 Q150,54 153,57" fill="none"
+                                stroke="var(--color-gold)" stroke-width="1.5" stroke-linecap="round" />
+                            <!-- Nose -->
+                            <path class="cat-nose" d="M147,63 L145,65 L149,65 Z" fill="var(--color-gold)"
+                                opacity="0.7" />
+                            <!-- Whiskers -->
+                            <line class="cat-whisker" x1="130" y1="62" x2="110" y2="58" stroke="var(--color-gold)"
+                                stroke-width="1" opacity="0.5" />
+                            <line class="cat-whisker" x1="130" y1="65" x2="108" y2="65" stroke="var(--color-gold)"
+                                stroke-width="1" opacity="0.5" />
+                            <line class="cat-whisker" x1="164" y1="62" x2="184" y2="58" stroke="var(--color-gold)"
+                                stroke-width="1" opacity="0.5" />
+                            <line class="cat-whisker" x1="164" y1="65" x2="186" y2="65" stroke="var(--color-gold)"
+                                stroke-width="1" opacity="0.5" />
+                            <!-- Tail -->
+                            <path class="cat-tail" d="M40,85 Q20,70 30,50 Q35,40 45,45" fill="none"
+                                stroke="var(--color-gold)" stroke-width="2" stroke-linecap="round" />
+                            <!-- Zzz -->
+                            <text class="cat-zzz" x="170" y="40" fill="var(--color-gold)" font-size="12"
+                                opacity="0">z</text>
+                            <text class="cat-zzz cat-zzz--2" x="180" y="30" fill="var(--color-gold)" font-size="10"
+                                opacity="0">z</text>
+                            <text class="cat-zzz cat-zzz--3" x="188" y="22" fill="var(--color-gold)" font-size="8"
+                                opacity="0">z</text>
+                        </svg>
+                        <p class="bento__card-text cat-text">Purr-fect just like you.</p>
+                        <span class="bento__card-label">Cat Lover</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: The Sweet Tooth (Flip Card) -->
+                <div class="bento__card bento__card--chocolate glass-card" id="card-chocolate" role="button"
+                    tabindex="0" aria-label="Click to flip">
+                    <div class="flip-card__inner" id="flip-inner">
+                        <!-- Front -->
+                        <div class="flip-card__face flip-card__front">
+                            <div class="chocolate-icon" aria-hidden="true">
+                                <div class="chocolate-bar">
+                                    <div class="chocolate-square"></div>
+                                    <div class="chocolate-square"></div>
+                                    <div class="chocolate-square"></div>
+                                    <div class="chocolate-square"></div>
+                                    <div class="chocolate-square"></div>
+                                    <div class="chocolate-square"></div>
+                                </div>
+                            </div>
+                            <span class="bento__card-label">Sweet Tooth</span>
+                            <p class="bento__card-hint">Tap me</p>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card__face flip-card__back">
+                            <p class="flip-card__message">Sweeter than any chocolate in the world.</p>
+                            <span class="flip-card__heart">♥</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: The Core -->
+                <div class="bento__card bento__card--core glass-card" id="card-core">
+                    <div class="core-glow" aria-hidden="true"></div>
+                    <p class="bento__card-core-text">
+                        But mostly...<br>
+                        <span class="highlight-lg">You & Me.</span>
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ─── REASONS I LOVE YOU — TIMELINE ────────────── -->
+        <section id="timeline" class="timeline">
+            <div class="section-header">
+                <span class="section-header__tag">An Infinite List</span>
+                <h2 class="section-header__title">Why I Love <span class="highlight jana-name">Jana</span></h2>
+            </div>
+
+            <div class="timeline__track">
+                <div class="timeline__line" aria-hidden="true"></div>
+
+                <div class="timeline__card glass-card timeline__card--left" data-index="0">
+                    <span class="timeline__card-number">01</span>
+                    <h3 class="timeline__card-title">Your Laugh</h3>
+                    <p class="timeline__card-text">The way your laugh fills a room — it rewires my entire universe every
+                        single time.</p>
+                </div>
+
+                <div class="timeline__card glass-card timeline__card--right" data-index="1">
+                    <span class="timeline__card-number">02</span>
+                    <h3 class="timeline__card-title">Your Eyes</h3>
+                    <p class="timeline__card-text">Looking into your eyes feels like staring at the edge of infinity. I
+                        never want to look away.</p>
+                </div>
+
+                <div class="timeline__card glass-card timeline__card--left" data-index="2">
+                    <span class="timeline__card-number">03</span>
+                    <h3 class="timeline__card-title">Your Kindness</h3>
+                    <p class="timeline__card-text">The softness in your heart could heal the world. It already healed
+                        mine.</p>
+                </div>
+
+                <div class="timeline__card glass-card timeline__card--right" data-index="3">
+                    <span class="timeline__card-number">04</span>
+                    <h3 class="timeline__card-title">Your Strength</h3>
+                    <p class="timeline__card-text">You carry so much with so much grace. You are the strongest soul I
+                        know.</p>
+                </div>
+
+                <div class="timeline__card glass-card timeline__card--left" data-index="4">
+                    <span class="timeline__card-number">05</span>
+                    <h3 class="timeline__card-title">Everything</h3>
+                    <p class="timeline__card-text">I don't love you for one reason. I love you for every breath you take
+                        and every word you say.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ─── CLOSING — FINAL MESSAGE ──────────────────── -->
+        <section id="closing" class="closing">
+            <div class="closing__content">
+                <p class="closing__pretext">And if you ever wonder...</p>
+                <h2 class="closing__title">
+                    Yes, <span class="highlight jana-name">Jana</span>.<br>
+                    It was always you.
+                </h2>
+                <p class="closing__subtitle">Every line of code. Every pixel. Every breath.</p>
+                <div class="closing__heart" aria-hidden="true">
+                    <svg viewBox="0 0 100 90" xmlns="http://www.w3.org/2000/svg">
+                        <path class="heart-path"
+                            d="M50,85 C25,65 0,50 0,30 C0,10 15,0 30,0 C40,0 48,5 50,15 C52,5 60,0 70,0 C85,0 100,10 100,30 C100,50 75,65 50,85Z"
+                            fill="none" stroke="var(--color-gold)" stroke-width="1.5" />
+                    </svg>
+                </div>
+                <span class="closing__signature">Forever yours, Chouaib.</span>
+            </div>
+        </section>
+
+        <!-- ─── THE "DO YOU LOVE ME?" GAME ────────────── -->
+        <section id="love-game" class="love-game">
+            <div class="love-game__glow" aria-hidden="true"></div>
+            <div class="love-game__content">
+                <span class="love-game__tag">One last question...</span>
+                <h2 class="love-game__title" id="love-game-title">
+                    One last question, <span class="highlight jana-name">Jana</span>...
+                </h2>
+                <p class="love-game__question" id="love-game-question">Do you love me?</p>
+
+                <div class="love-game__buttons" id="love-game-buttons">
+                    <button class="love-game__btn love-game__btn--yes glass-card" id="btn-yes">
+                        <span class="love-game__btn-text">Yes</span>
+                        <span class="love-game__btn-glow" aria-hidden="true"></span>
+                    </button>
+                    <button class="love-game__btn love-game__btn--no glass-card" id="btn-no">
+                        <span class="love-game__btn-text" id="btn-no-text">No</span>
+                    </button>
+                </div>
+
+                <!-- Victory state (hidden by default) -->
+                <div class="love-game__victory" id="love-game-victory">
+                    <p class="love-game__victory-text">I knew it! I love you more, Chouaib ❤️</p>
+                    <span class="love-game__victory-heart" aria-hidden="true">💖</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Full-screen celebration canvas -->
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- KONAMI LOVE LETTER MODAL                               -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <div id="love-modal" class="love-modal" role="dialog" aria-modal="true" aria-label="Love letter from Chouaib">
+        <div class="love-modal__overlay"></div>
+        <div class="love-modal__content glass-card">
+            <button class="love-modal__close" id="modal-close" aria-label="Close">&times;</button>
+            <span class="love-modal__tag">A Secret Letter</span>
+            <h2 class="love-modal__title">My Dearest <span class="highlight jana-name">Jana</span>,</h2>
+            <div class="love-modal__letter">
+                <p>If you're reading this, it means you typed my name — letter by letter — and that alone makes my heart
+                    race.</p>
+                <p>I built this entire world of light and code just so you could feel, even for a second, what I feel
+                    every moment I think of you.</p>
+                <p>You are the gravity that holds my universe together. The warmth in my coldest nights. The reason my
+                    code compiles and my heart beats.</p>
+                <p>I don't need 11:11 to make a wish, because you are already everything I've ever wished for.</p>
+                <p>I love you beyond the last digit of pi. Beyond the last star in the sky. Beyond words, beyond code,
+                    beyond everything.</p>
+                <p class="love-modal__closing">
+                    Endlessly and irrevocably yours,<br>
+                    <span class="love-modal__signature">Chouaib</span>
+                </p>
+            </div>
+            <div class="love-modal__hearts" aria-hidden="true">
+                <span>♥</span><span>♥</span><span>♥</span><span>♥</span><span>♥</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- SCRIPTS (CDN Libraries + Custom)                       -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- GSAP Core + ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
